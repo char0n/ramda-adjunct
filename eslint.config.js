@@ -120,6 +120,8 @@ export default [
       'mocha/max-top-level-suites': 'off',
       'mocha/no-setup-in-describe': 'off',
       'mocha/consistent-spacing-between-blocks': 'off',
+      'mocha/no-conditional-tests': 'off',
+      'mocha/no-async-in-sync-tests': 'off',
       'no-unused-vars': 'off',
     },
   },

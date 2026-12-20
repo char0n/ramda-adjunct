@@ -121,13 +121,13 @@
     "eslint": "^10.0.0",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-import-x": "^4.16.2",
-    "eslint-plugin-mocha": "^11.2.0",
+    "eslint-plugin-mocha": "^12.0.2",
     "eslint-plugin-prettier": "^5.5.4",
     "eslint-plugin-ramda": "^2.5.1",
     "fantasy-land": "5.0.1",
     "fantasy-laws": "=2.0.1",
     "folktale": "=2.3.2",
-    "glob": "=13.0.6",
+    "glob": "=14.0.6",
     "husky": "9.1.7",
     "jsdoc": "=4.0.5",
     "jsverify": "0.8.4",
@@ -150,7 +150,7 @@
     "tsd": "0.33.0",
     "typescript": "=5.9.3",
     "webpack": "=5.112.2",
-    "webpack-cli": "7.2.3"
+    "webpack-cli": "7.3.1"
   },
   "tsd": {
     "directory": "types/test",
